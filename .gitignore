@@ -1,0 +1,19 @@
+# Secrets & local config
+.env
+rclone.conf
+mcp_bearer_token.txt
+cookies.txt
+credentials.json
+*.secret
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

@@ -1,0 +1,9 @@
+# Example rclone.conf for Quark Drive via AList/OpenList WebDAV
+# Generate via: bash setup_quark.sh
+
+[quark]
+type = webdav
+url = http://127.0.0.1:5244/dav/quark
+vendor = other
+user = admin
+pass = YOUR_OBSCURED_RCLONE_PASSWORD
